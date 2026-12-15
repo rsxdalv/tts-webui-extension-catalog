@@ -234,7 +234,11 @@
                 "license": "MIT",
                 "website": "https://github.com/resemble-ai/chatterbox",
                 "extension_website": "https://github.com/rsxdalv/tts_webui_extension.chatterbox",
-                "extension_platform_version": "0.0.1"
+                "extension_platform_version": "0.0.1",
+                "python": "3.13",
+                "torch_by_gpu": {
+                    "NVIDIA GPU, older than Turing (GTX 10xx, 9xx, Volta)": "cu126-torch214"
+                }
             },
             {
                 "package_name": "tts_webui_extension.kokoro",
