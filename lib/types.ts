@@ -13,6 +13,8 @@ export interface Extension {
   extension_platform_version: string
   recommended?: boolean
   featured?: boolean
+  /** Kept in the data but not listed (its repository no longer exists). */
+  hidden?: boolean
   proxy?: string
 }
 
