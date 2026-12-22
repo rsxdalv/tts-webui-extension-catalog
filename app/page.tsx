@@ -57,12 +57,13 @@ export default function ExtensionMarketplace() {
       extensions.push(...group);
     });
     extensions.push(...extensionsData.decorators);
+    const listed = extensions.filter((ext) => !ext.hidden);
     if (hideBuiltins) {
-      return extensions.filter(
+      return listed.filter(
         (ext) => !ext.package_name.startsWith("extensions.builtin."),
       );
     }
-    return extensions;
+    return listed;
   }, [hideBuiltins]);
 
   // Get extensions by category
